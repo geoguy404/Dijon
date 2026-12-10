@@ -1,8 +1,9 @@
 :root {
     --bg_color: #212121;
+    --bg_color2: #1A1A1A;
     --text_color: #F2F2F2;
     --accent-color: #C49102;
-    --font-family: 'Arial', sans-serif;
+    --font-family: 'Inter', 'common', sans-serif;
     --font-size: 16px;
     --line-height: 1.5;
 }
@@ -14,4 +15,73 @@ body {
     font-family: var(--font-family);
     font-size: var(--font-size);
     line-height: var(--line-height);
+    margin: 0;
+}
+
+
+aside {
+    background-color: var(--accent-color);
+    padding: 20px;
+    max-width: 300px;
+    margin: 20px auto;
+    color: var(--text_color);
+    border-radius: 5px;
+}
+.navbar ul {
+    background-color: var(--bg_color2);
+    overflow: hidden;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%; 
+    display: flex;
+    flex-direction: row;
+}
+li a {
+    display: block;
+    color: var(--text_color);
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 5px;
+    border-radius: 5px;
+}
+li a:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+.active-link {
+    background-color: var(--accent-color);
+    color: white;
+ }
+
+ #logo img {
+    padding: 10px 20px;
+    height: 40px;
+    width: auto;
+    margin-right: 10px;
+}
+
+
+.main {
+    padding: 0;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+
+.panel {
+    background-color: var(--bg_color2);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+    flex: 1; 
+    height: 800px;
+}
+
+#right-sidebar, #left-sidebar {
+    max-width: 150px;
 }
