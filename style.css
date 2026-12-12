@@ -21,6 +21,16 @@
     --text-muted: #716B60;
 
     --border: #343027;
+
+    --nbg-primary: #F5F2EA;
+    --nbg-secondary: #EDE9DF;
+    --nbg-card: #FFFFFF;
+    --nbg-elevated: #FAF8F3;
+    --ntext-primary: #29251D;
+    --ntext-secondary: #777064;
+    --ntext-muted: #A39B8D;
+
+
 }
 
 :root[data-theme="light"] {
@@ -40,6 +50,14 @@
     --text-muted: #A39B8D;
 
     --border: #DDD7CB;
+
+    --nbg-primary: #11100D;
+    --nbg-secondary: #191712;
+    --nbg-card: #211F19;
+    --nbg-elevated: #29261F;
+    --ntext-primary: #F1EDE3;
+    --ntext-secondary: #A49D8E;
+    --ntext-muted: #716B60;
 }
 
 
@@ -151,21 +169,23 @@ aside {
 
 
 .main {
-    padding: 0;
-    margin: 0 auto;
     display: flex;
-    align-items: center;
-    text-align: center;
+    align-items: stretch;
+    margin: 0;
+    min-height: calc(100vh - 60px);
 }
 
-
 .panel {
+    width: min(500px, 100%);
     background-color: var(--bg-secondary);
     padding: 20px;
     margin: 10px;
     border-radius: 5px;
-    flex: 1; 
-    height: 800px;
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 #right-sidebar, #left-sidebar {
@@ -193,18 +213,18 @@ aside {
 }
 
 #clBt-1 {
-    background-color: var(--accent) ;
-    color: var(--text-primary);
+    background-color: var(--nbg-primary); ;
+    color: var(--ntext-primary);
 }
 #clBt-2 {
-    background-color: var(--accent-muted);
-    color: var(--text-primary);     
+    background-color: var(--nbg-secondary);
+    color: var(--ntext-primary);     
 }
 #clBt-3 {
-    background-color: var(--accent-hover);
-    color: var(--text-primary);
+    background-color: var(--nbg-card);
+    color: var(--ntext-primary);
 }
 #clBt-4 {
-    background-color: var(--bg-primary);
-    color: var(--text-primary); 
+    background-color: var(--accent);
+    color: var(--ntext-primary); 
 }
