@@ -78,7 +78,12 @@ aside {
     width: auto;
 }
 
-li a {
+.navbar ul li {
+    display: flex;
+    align-items: center;
+}
+
+.navbar a {
     display: block;
     color: var(--text-primary);
     text-align: center;
@@ -89,7 +94,7 @@ li a {
     margin: 5px;
     border-radius: 5px;
 }
-li a:hover {
+.navbar a:hover {
     background-color: var(--accent-hover);
     color: #ffffff;
 }
@@ -113,8 +118,8 @@ li a:hover {
 
 .checkbox-label {
     background-color: var(--bg-card);
-    width: 50px;
-    height: 26px;
+    width: 40px;
+    height: 20px;
     border-radius: 50px;
     position: relative;
     padding: 5px;
@@ -126,11 +131,11 @@ li a:hover {
 
 .checkbox-label .ball {
     background-color: var(--text-primary);
-    width: 22px;
-    height: 22px;
+    width: 20px;
+    height: 20px;
     position: absolute;
     left: 2px;
-    top: 2px;
+    top: 5px;
     border-radius: 50%;
     transition: transform 0.2s linear;
 }
