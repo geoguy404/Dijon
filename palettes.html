@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Dijon</title>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li id="logo"><img src="Dijon.svg" alt="Dijon Logo"></li>
+            <li><a href="index.html">Colors</a></li>
+            <li><a href="index.html">Palettes</a></li>
+            <li><a href="index.html">Inventory</a></li>
+        </ul>
+        <ul>
+            <li><a href="index.html">Login</a></li>
+            <li>          
+                <input type="checkbox" class="checkbox" id="theme-checkbox" />
+              <label for="theme-checkbox" class="checkbox-label">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+                <span class="ball"></span>
+              </label>
+            </li>
+        </ul>
+    </nav>
+    <div class="main">
+        <div class="panel" id="left-sidebar">
+            <h2>Menu</h2>
+            <ul>
+                <li>Color</li>
+                <li>Color</li>
+                <li>Color</li>
+            </ul>
+        </div>
+        <div class="panel" id="content">
+            <h1>Welcome to Dijon</h1>
+            <div class="palette">
+<div class="palette">
+    <button class="color-button" data-color="#F5F2EA" id="clBt-1">Color 1</button>
+    <button class="color-button" data-color="#EDE9DF" id="clBt-2">Color 2</button>
+    <button class="color-button" data-color="#FFFFFF" id="clBt-3">Color 3</button>
+    <button class="color-button" data-color="#C49102" id="clBt-4">Color 4</button>
+</div>
+            </div>                               
+        </div>
+        <div class="panel" id="right-sidebar">
+            <h2>Right Sidebar</h2>
+            <p>This is the right sidebar content.</p>
+        </div>
+    </div>
+    <div id="toast" class="toast">
+        Copied to clipboard!
+    </div>
+</body>
+</html>

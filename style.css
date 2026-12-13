@@ -190,15 +190,16 @@ aside {
 
 #right-sidebar, #left-sidebar {
     max-width: 150px;
+    align-items: left;
+    padding: 10px;
 }
 
 
-.palette {
+.action-buttons {
     display: flex;
     flex-direction: column;
     justify-content: center;
     margin-top: 20px;
-    width: 500px;
     border-radius: 15px;
     overflow: hidden;
 }
@@ -227,4 +228,45 @@ aside {
 #clBt-4 {
     background-color: var(--accent);
     color: var(--ntext-primary); 
+}
+
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    background-color: var(--bg-elevated);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+
+    padding: 12px 20px;
+    border-radius: 8px;
+
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+.home-action-button {
+    background-color: var(--accent);
+    color: var(--ntext-primary);
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    text-align: left;
+    width: 180px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
 }
